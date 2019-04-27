@@ -147,7 +147,7 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 * build the model and classify data using CNN Classification.
 * plot accuracy and loss.
 
-https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_3_cnn.JPG
+![]( https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_3_cnn.JPG)
 
 **Output**
 

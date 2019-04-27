@@ -72,7 +72,7 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_batch_size_1024.JPG)
 
-***Optimizers  - To update the model in response to the output of the loss function.**
+**Optimizers  - To update the model in response to the output of the loss function.**
 
 **Adam**
 
@@ -106,21 +106,29 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 **Workflow** 
 
-* Load the model
-* Split the train and test data
+* Load the model.
+* Split the train and test data.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_2_normalization.JPG)
+
 * Build the sequential model.
 * Fit the model and plot the graph.
 * Change the hyperparameters like learning rate, activation function, optimizer, batch size to improve the accuracy
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_2_hyperparms.JPG)
 
 **Output**
 **Loss on Tensor Board**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_2_tensorboard.JPG)
+
 **Accuracy** 
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_2_accuracy.JPG)
 
 **Change in Hyperparameters to improve accuracy.**
 
-
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_2_hyperparams.JPG)
 
 ### **3.Image classification with CNN model on Monkey species**
 
@@ -132,14 +140,20 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 **Workflow**
 * load monkey species data set.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task3_load_model.JPG)
+
 * using imagedatagenerator create train and test generator.
 * build the model and classify data using CNN Classification.
 * plot accuracy and loss.
+
+https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_3_cnn.JPG
 
 **Output**
 
 **Accuracy and loss graph**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_3_loss.JPG)
 
 ### **4. Implementation of text classification with CNN model**
 
@@ -150,12 +164,22 @@ created a sequential model and added convolution layer.
 
 **Workflow**
 * load moviereviews data set.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_4_preprocessing.JPG)
+
 * Tokenize the dataset.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/task_4_tokenization.JPG)
+
 * Add convolution layers - input layer, Dropout layer, Maxpool Layer, Dense layer - 256 feature maps, Dense layer with 1 feature map.
 * Fit the model
 
+![](https://github.com/NikithaPateel/Deep-Learning/tree/master/output_lab3/code_screenshots)
+
 **Output**
 **Accuracy**
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_4_accuracy.JPG)
 
 ### **5. Implementation of text classification with LSTMmodel**
 
@@ -164,12 +188,15 @@ created a sequential model and added convolution layer.
 Used movies dataset.
 created a sequential model and added LSTM layer.
 
-
 **Workflow**
 * load moviereviews data set.
 * Tokenize the dataset.
 * Add LSTM layers - input layer, Dropout layer, Maxpool Layer, Dense layer - 256 feature maps, Dense layer with 1 feature map.
 * Fit the model
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_5_cnn.JPG)
+
 **Output**
 **Accuracy**
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_5_lstm_1.JPG)

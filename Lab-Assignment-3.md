@@ -33,39 +33,65 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 **Implementation of Linear Regression**
 * Load the model
 * Split the train and test data
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/load_data.JPG)
+
 * Build the sequential model.
 * Fit the model plot the graph.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/create_model.JPG)
+
 * Change the hyperparameters like learning rate, activation function, optimizer, batch size
 
 **Output**
 
+**Accuracy**
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_accuracy.JPG)
+
 **Graph of Loss on TensorBoard**
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_tensor_board.JPG)
 
 **Learning Rate** - parameter to decide the weight of the network.
 **Learning Rate = 0.01**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_lr_low.JPG)
+
 **Learning Rate = 10**
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_lr_high.JPG)
 
 **Batch Size - Factor to decide the amount of training data to be used in an iteration.**
 
 **Batchsize = 32**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_batch_size_32.JPG)
+
 **Batchsize = 1024**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_batch_size_1024.JPG)
 
 ***Optimizers  - To update the model in response to the output of the loss function.**
 
 **Adam**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_optimizer_adamax.JPG)
+
 **SGD**
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_SGD_optimizer.JPG)
 
 **Activation Function  - defines whether neurons must be active or not.**
 
 **sigmoid**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_activation_sigmoid.JPG)
+
+
 **tanh**
 
-
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_activation_tanh.JPG)
 
 
 ### **2 Logistic Regression**

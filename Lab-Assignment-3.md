@@ -22,7 +22,7 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 **Approach**: 
 
-* Used imdb dataset.
+* Used car dataset.
 * Created a sequential model.
 * Used 'sigmoid' activation function.
 * Optimizers = Adadelta , SGD
@@ -34,12 +34,12 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 * Load the model
 * Split the train and test data
 
-![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/load_data.JPG)
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/Linear_regression/code_1.JPG)
 
 * Build the sequential model.
 * Fit the model plot the graph.
 
-![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/code_screenshots/create_model.JPG)
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/Linear_regression/code_2.JPG)
 
 * Change the hyperparameters like learning rate, activation function, optimizer, batch size
 

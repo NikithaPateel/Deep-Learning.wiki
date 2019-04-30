@@ -200,3 +200,8 @@ created a sequential model and added LSTM layer.
 **Accuracy**
 
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_5_lstm_1.JPG)
+
+### **CNN and LSTM models for the text classification**
+
+Results show that LSTM model is good for test classification. It gave better accuracy when compared to CNN.
+

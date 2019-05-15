@@ -26,13 +26,14 @@ We are intending to do build a deep learning algorithm that reads the training d
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/system_architecture.JPG)
 
 ### **Approach:**
-Used Kaggle dataset
-Performed data augmentation
-Built a sequential layer.
-Added Convolution Layers- input layer, Dropout layer, Maxpool Layer, Dense layer - 256 feature maps, Dense layer with 5 feature map.
-Compiled the model using Adam Optimizer with learning rate 0.0001.
-Trained the model with batch size 128,epochs 20.
-Build a single page web application to pass retina image as input and get the classification based on the predictions.
+
+* Used Kaggle dataset
+* Performed data augmentation
+* Built a sequential layer.
+* Added Convolution Layers- input layer, Dropout layer, Maxpool Layer, Dense layer - 256 feature maps, Dense layer with 5 feature map.
+* Compiled the model using Adam Optimizer with learning rate 0.0001.
+* Trained the model with batch size 128,epochs 20.
+* Build a single page web application to pass retina image as input and get the classification based on the predictions.
 
 ### **Workflow:**
 
@@ -46,6 +47,12 @@ Build the sequential model usind CNN classification.
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/cnn_layer.JPG)
 
 Plot the accuracy and loss
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/accuracy.JPG)
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/Figure_1.png)
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/Figure_2.png)
 
 save the model.
 
@@ -78,7 +85,7 @@ Find the predicted values in the histogram plot.
 ### **Conclusion**
 
 We hereby came with a general and productive conclusion by implementing Convolution neural networks classification model and implementing it on the data set, thereby training and testing our model to find out the stage of DR.
-This structure is easy to deploy in doctor's office and would save additional cost and time required to put in for testing purposes in order to identify the stage of DR..
+This structure is easy to deploy in doctor's office and would save additional cost and time required to put in for testing purposes in order to identify the stage of DR.
 
 References:
 

@@ -23,6 +23,8 @@ We are intending to do build a deep learning algorithm that reads the training d
 
 ### **System Architecture**
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/system_architecture.JPG)
+
 ### **Approach:**
 Used Kaggle dataset
 Performed data augmentation
@@ -35,13 +37,43 @@ Build a single page web application to pass retina image as input and get the cl
 ### **Workflow:**
 
 Load the images from the respective directories.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/load_model.JPG)
+
 Pre process the images.
 Build the sequential model usind CNN classification.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/cnn_layer.JPG)
+
 Plot the accuracy and loss
+
 save the model.
 Load the trained model.
+Upload.html
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/upload_html.JPG)
+
+app.py(to upload and predict)
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/app.JPG)
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/accuracy_plot.JPG)
+
+Predict.html
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/predict_html.JPG)
+
 Upload the image that needs to be predicted.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/upload_file.JPG)
+
 Find the predicted values in the histogram plot.
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/predictions.JPG)
+
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/probabilities.JPG)
+
+
 
 ### **Conclusion**
 

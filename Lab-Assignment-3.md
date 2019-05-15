@@ -49,6 +49,8 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_accuracy.JPG)
 
+
+
 **Graph of Loss on TensorBoard**
 
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/output_lab3/task_1_tensor_board.JPG)

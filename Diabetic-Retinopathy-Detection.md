@@ -48,6 +48,8 @@ Build the sequential model usind CNN classification.
 
 Plot the accuracy and loss
 
+![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/accuracy_plot.JPG)
+
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/accuracy.JPG)
 
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/output/Figure_1.png)
@@ -65,8 +67,6 @@ Load the trained model.
 app.py(to upload and predict)
 
 ![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/app.JPG)
-
-![](https://github.com/NikithaPateel/Deep-Learning/blob/master/project/code/accuracy_plot.JPG)
 
 **Predict.html**
 
